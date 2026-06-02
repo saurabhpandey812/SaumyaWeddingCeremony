@@ -1,0 +1,33 @@
+:root {
+  --gold-primary: #d4af37;
+  --gold-light: #f2c94c;
+  --gold-dark: #b8941f;
+  --rose-accent: #e8a87c;
+  --maroon: #800020;
+  --maroon-deep: #2c1810;
+  --royal-bg: #130a0c;
+  --dark-bg: #1a120f;
+  --cream-bg: #fdf8f3;
+  --glass-white: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(212, 175, 55, 0.35);
+  --text-light: #faf7f2;
+  --text-muted: rgba(250, 247, 242, 0.7);
+  /* legacy aliases */
+  --gold: var(--gold-primary);
+  --rose: var(--rose-accent);
+  --dark: var(--dark-bg);
+  --family-bg: rgba(255, 255, 255, 0.9);
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--cream-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
