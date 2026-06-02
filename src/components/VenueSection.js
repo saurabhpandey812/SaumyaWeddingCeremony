@@ -3,8 +3,6 @@ import React from 'react';
 const locationDetails = [
   {
     id: 'tilak',
-    // title: 'Tilak Ceremony',
-    // tagline: 'Shubh Aarambh • Tilak',
     title: 'Tilak Sanskar',
     tagline: 'Parivaarik Aashirvaad • Vivah Ka Shubh Aarambh',
     location: 'Kaituka',
@@ -12,9 +10,8 @@ const locationDetails = [
       `welcomes the first ritual with warm lamps, handcrafted rangolis and the promise of laughter echoing through the mango groves.`,
     address: 'Vill+Post:Kaituka, Saran, Bihar',
     timing: '11:00 AM • 20 June 2026',
-    mapLink: 'https://maps.app.goo.gl/dGWMRHHVuYdKKCg5A',
-    // embedLink: 'https://maps.google.com/maps?q=Village+Ratai+Lucknow&output=embed',
-    embedLink: 'https://maps.google.com/maps?q=S+R+Garden+and+Marriage+Lawn&output=embed',
+    mapLink: 'https://maps.app.goo.gl/w92mR4UG8xbajzLy5',
+    embedLink: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d370.7596595970393!2d84.99248529142072!3d25.95758756416632!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed35c21f0ad83b%3A0x2a030b43faaa67af!2sUncha%20kaituka!5e1!3m2!1sen!2sin!4v1780410666942!5m2!1sen!2sin',
     chip: 'Tilak',
   },
   {
